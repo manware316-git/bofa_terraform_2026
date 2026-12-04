@@ -1,0 +1,19 @@
+#os_image = "ami-07c7e8b60dec8165c"
+#vm_key_name = "manoj-datadog"
+#vm_name = "mano-ec2-server2"
+#vm_size = "t2.nano"
+#vpc_info = "vpc-0fc2423d09f6affec"
+#vpc_subnet_range = "172.31.49.128/28"
+#vpc_subnet_name = "manoj-subnet"
+#vpc_public_ip = true
+
+os_image = "ami-07c7e8b60dec8165c"
+vm_key_name = "ashu-datadog"
+vm_name = "manoj-server"
+vm_size = "t2.medium"
+vpc_info = "vpc-0fc2423d09f6affec"
+vpc_subnet_range = "172.31.48.32/28"
+vpc_subnet_name = "manoj-subnet"
+vpc_public_ip = true
+aws_key_name = "manoj-ssh-key"
+cloud_region = "us-east-2"
